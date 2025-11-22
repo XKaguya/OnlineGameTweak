@@ -34,7 +34,7 @@ namespace OnlineGameTweak.Patches
 
                 Plugin.ValueText = Plugin.TextInstance.GetComponent<TextMeshProUGUI>();
                 Plugin.ValueText.font = font;
-                Plugin.ValueText.color = new Vector4(0.7882f, 0.9137f, 0.902f, 1);
+                Plugin.ValueText.color = Color.cyan;
                 Plugin.ValueText.fontSize = 24f;
                 Plugin.ValueText.enableWordWrapping = false;
                 Plugin.ValueText.alignment = TextAlignmentOptions.BaselineRight;
