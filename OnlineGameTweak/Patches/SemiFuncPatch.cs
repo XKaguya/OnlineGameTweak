@@ -12,6 +12,12 @@ namespace OnlineGameTweak.Patches
         {
             if (Configuration.Enabled.Value)
             {
+                if (!Plugin.IsPublic)
+                {
+                    Plugin.Logger.LogInfo($"Ignore for private game.");
+                    return true;
+                }
+
                 RunManager.instance.ResetProgress();
                 if (saveFileName != null)
                 {

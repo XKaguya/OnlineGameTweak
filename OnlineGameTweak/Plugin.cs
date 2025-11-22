@@ -15,10 +15,11 @@ namespace OnlineGameTweak
 
         private const string Name = "OnlineGameTweak";
         const string Guid = "Kaguya.Repo.OnlineGameTweak";
-        const string Version = "1.0.0.0";
+        const string Version = "1.0.1";
 
         public static GameObject TextInstance;
         public static TextMeshProUGUI ValueText;
+        public static bool IsPublic;
 
         private void Awake()
         {

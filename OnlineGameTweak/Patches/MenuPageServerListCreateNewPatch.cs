@@ -12,6 +12,8 @@ namespace OnlineGameTweak.Patches
         {
             if (Configuration.Enabled.Value)
             {
+                Plugin.IsPublic = true;
+
                 DataDirector.instance.networkServerName = __instance.menuTextInput.textCurrent;
                 SemiFunc.MainMenuSetMultiplayer();
                 MenuManager.instance.PageCloseAll();
